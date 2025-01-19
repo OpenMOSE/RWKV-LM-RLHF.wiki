@@ -108,7 +108,7 @@ python rlhf_generate_reject_csv.py --load_model 'myfolder/models/RWKV-x060-World
 *Note: Ensure your input CSV maintains the required column structure (prompt, chosen, reject) even if the reject column is empty.*
 
 ### 1. Data Preprocessing
-First, we need to tokenize the dataset and generate reference logits:
+First, we need to tokenize the dataset:
 
 ```bash
 python rlhf_generate_save.py  --load_model 'myfolder/models/RWKV-x060-World-1B6-v2.1-20240328-ctx4096.pth' \
