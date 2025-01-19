@@ -18,7 +18,7 @@ RWKV-LM-RLHF primarily functions as a PEFT (Parameter-Efficient Fine-Tuning) tra
 
 ### RLHF Implementation
 
-#### 1. DPO (Direct Preference Optimization)
+#### 1. DPO (Direct Preference Optimization) [More Info](https://github.com/OpenMOSE/RWKV-LM-RLHF/wiki/Direct-Preference-Optimization)
 A method that directly optimizes language models based on human preferences without requiring reward modeling or reinforcement learning.
 
 #### 2. ORPO (Odds Ratio Preference Optimization)
