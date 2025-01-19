@@ -122,7 +122,6 @@ python train.py --load_model 'myfolder/models/RWKV-x060-World-1B6-v2.1-20240328-
  --rlhf_train_file 'example/DPO/output_save/rlhf_example_dataset.save' \
  --rlhf_max_corpus_len 1024
  --accumulate_grad_batches 16
- # ... (rest of the parameters)
 ```
 
 ### Key Training Parameters
@@ -135,6 +134,7 @@ python train.py --load_model 'myfolder/models/RWKV-x060-World-1B6-v2.1-20240328-
 - `--dpo_alpha`: SFT loss ratio (0-1.0, recommended: 0.1-0.5)
 - `--dpo_beta`: DPO loss constant (0-1.0, recommended: 0.01-0.1)
 - `--layer_profile`: Detailed training strategy configuration
+- `--rlhf_max_corpus_len`: Max Context Length(Prompt + chosen and Prompt + Reject)
 
 ### Monitoring Training Progress
 
