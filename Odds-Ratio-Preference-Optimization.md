@@ -158,7 +158,7 @@ python train.py --load_model 'myfolder/models/RWKV-x060-World-1B6-v2.1-20240328-
 - `--lr_init`: Initial learning rate (should be very low for RLHF)
 - `--lr_final`: Final learning rate (typically 1/5 of initial rate)
 - `--orpo_alpha`: ORPO Ratio (0-1.0, recommended: 0.0001 to 0.01)
-- `--layer_profile`: Detailed training strategy configuration
+- `--layer_profile`: Detailed training strategy configuration[check LayerProfile](https://github.com/OpenMOSE/RWKV-LM-RLHF/wiki/Layer-Profile)
 - `--rlhf_max_corpus_len`: Max Context Length(Prompt + chosen and Prompt + Reject)
 
 ### Monitoring Training Progress
