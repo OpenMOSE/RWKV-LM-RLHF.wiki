@@ -39,6 +39,8 @@ RWKV-LM-RLHF supports:
 
 *Note: Currently no cross-compatibility between versions*
 
+## How to try
+
 #### Reference Model
 For this guide, we use RWKV v6 1.6B model:
 [Download Link](https://huggingface.co/BlinkDL/rwkv-6-world/blob/main/RWKV-x060-World-1B6-v2.1-20240328-ctx4096.pth)
