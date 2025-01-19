@@ -27,7 +27,7 @@ A preference optimization technique that uses odds ratios to improve model align
 
 ### Training Methods
 
-#### 3. Pre-Instruct Tuning
+#### 3. Pre-Instruct Tuning [How to Use](https://github.com/OpenMOSE/RWKV-LM-RLHF/wiki/Pre%E2%80%90Instruct-Tuning)
 Initial phase of instruction tuning that prepares the model for more specific instruction following.
 
 #### 4. Instruct Tuning
