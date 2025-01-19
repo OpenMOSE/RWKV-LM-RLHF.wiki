@@ -149,7 +149,7 @@ python train.py --load_model 'myfolder/models/RWKV-x060-World-1B6-v2.1-20240328-
 - `--lr_final`: Final learning rate (typically 1/5 of initial rate)
 - `--dpo_alpha`: SFT loss ratio (0-1.0, recommended: 0.1-0.5)
 - `--dpo_beta`: DPO loss constant (0-1.0, recommended: 0.01-0.1)
-- `--layer_profile`: Detailed training strategy configuration
+- `--layer_profile`: Detailed training strategy configuration [check LayerProfile](https://github.com/OpenMOSE/RWKV-LM-RLHF/wiki/Layer-Profile)
 - `--rlhf_max_corpus_len`: Max Context Length(Prompt + chosen and Prompt + Reject)
 
 ### Monitoring Training Progress
