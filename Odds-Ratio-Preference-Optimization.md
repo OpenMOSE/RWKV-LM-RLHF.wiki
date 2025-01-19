@@ -77,11 +77,11 @@ RWKV-LM-RLHF provides two types of sample datasets:
 
 1. **Complete Dataset** (with reject responses)  
    Contains Prompt, Chosen, and Reject responses  
-   [View Sample](https://github.com/OpenMOSE/RWKV-LM-RLHF/blob/main/main/example/ORPO/output_csv/rlhf_example_dataset_withreject.csv)
+   [View Sample](https://github.com/OpenMOSE/RWKV-LM-RLHF/blob/main/main/example/DPO/output_csv/rlhf_example_dataset_withreject.csv)
 
 2. **Base Dataset** (without reject responses)  
    Contains only Prompt and Chosen responses  
-   [View Sample](https://github.com/OpenMOSE/RWKV-LM-RLHF/blob/main/main/example/ORPO/input_csv/rlhf_example_dataset.csv)
+   [View Sample](https://github.com/OpenMOSE/RWKV-LM-RLHF/blob/main/main/example/DPO/input_csv/rlhf_example_dataset.csv)
 
 ### Generating Reject Responses
 
