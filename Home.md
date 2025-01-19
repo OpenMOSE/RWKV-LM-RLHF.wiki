@@ -13,6 +13,7 @@ RWKV-LM-RLHF primarily functions as a PEFT (Parameter-Efficient Fine-Tuning) tra
 - Full parameter layers
 - PEFT(Bone,LoRA)
 - State-tuning
+- Very flexible layer configuration [check LayerProfile](https://github.com/OpenMOSE/RWKV-LM-RLHF/wiki/Layer-Profile)
 
 ## Features
 
