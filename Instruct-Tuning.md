@@ -102,7 +102,7 @@ python train.py --load_model "myfolder/models/RWKV-x060-World-1B6-v2.1-20240328-
 ### Key Training Parameters
 - `--load_model`: Source model path
 - `--ctx_len`: Training context length
-- `--layer_profile`: Layer configuration file
+- `--layer_profile`: Layer configuration file [Check LayerProfile](https://github.com/OpenMOSE/RWKV-LM-RLHF/wiki/Layer-Profile)
 - `--smoothing`: Logits averaging coefficient (recommended range: 0.001-0.05)
   - Higher values improve transfer performance but may mix languages
 - `--random_mode`: Enables random dataset selection
