@@ -96,6 +96,22 @@ python rlhf_generate_reject_csv.py --load_model 'myfolder/models/RWKV-x060-World
 
 *Note: Ensure your input CSV maintains the required column structure (prompt, chosen, reject) even if the reject column is empty.*
 
+### 1. Data Preprocessing
+First, we need to tokenize the dataset and generate reference logits:
+
+```bash
+python rlhf_dpo_generate_save.py  --load_model 'myfolder/models/RWKV-x060-World-1B6-v2.1-20240328-ctx4096.pth' \
+ --input_csv 'example/DPO/output_csv/rlhf_example_dataset_withreject.csv' \
+ --output_save 'example/DPO/output_save/rlhf_example_dataset.save' \
+ --target_pair_count 60
+```
+
+#### Parameters Explanation
+- `--load_model`: Path to the base model
+- `--input_csv`: Path to CSV file containing prompt, chosen, and reject columns
+- `--output_save`: Path for saving processed dataset (used for training)
+- `--target_pair_count`: Number of pairs to process (recommend: 2x the number of pairs in CSV)
+
 ### 2. Training Configuration
 
 Launch training with the following command:
