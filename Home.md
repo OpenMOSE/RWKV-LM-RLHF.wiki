@@ -47,4 +47,3 @@ RWKV-LM-RLHF is currently in development. We welcome contributions from the comm
 © 2025 OpenMOSE
 
 ---
-*[Click here for detailed documentation of each feature]*
