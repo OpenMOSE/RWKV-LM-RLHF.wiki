@@ -57,11 +57,39 @@ prompt,chosen,reject
 who are you?,i'm RWKV whats up?,'i'm an AI Assistant. how can i help you?
 ```
 
-### 3. Training Process
+### Dataset Examples
 
-The DPO training process involves:
-1. Offline collection of logits from the base model for:
-   - Prompts
-   - Chosen responses
-   - Rejected responses
-2. Using these logits to perform DPO training
+#### Sample Datasets
+RWKV-LM-RLHF provides two types of sample datasets:
+
+1. **Complete Dataset** (with reject responses)  
+   Contains Prompt, Chosen, and Reject responses  
+   [View Sample](https://github.com/OpenMOSE/RWKV-LM-RLHF/blob/main/main/example/DPO/output_csv/rlhf_example_dataset_withreject.csv)
+
+2. **Base Dataset** (without reject responses)  
+   Contains only Prompt and Chosen responses  
+   [View Sample](https://github.com/OpenMOSE/RWKV-LM-RLHF/blob/main/main/example/DPO/input_csv/rlhf_example_dataset.csv)
+
+### Generating Reject Responses
+
+The repository includes a utility to automatically generate reject responses using the base model. This is useful when you only have preferred responses available.
+
+#### Command Structure
+```bash
+python rlhf_generate_reject_csv.py --load_model 'myfolder/models/RWKV-x060-World-1B6-v2.1-20240328-ctx4096.pth' \
+ --input_csv 'example/DPO/input_csv/rlhf_example_dataset.csv' \
+ --output_csv 'example/DPO/output_csv/rlhf_example_dataset_withreject.csv' \
+ --strategy 'cuda fp16' 
+```
+
+#### Parameters Explanation
+
+- `--load_model`: Path to the model used for generating reject responses
+- `--input_csv`: Path to input CSV file
+  - Must contain columns: prompt, chosen, reject (reject can be empty)
+- `--output_csv`: Path where the generated dataset will be saved
+- `--strategy`: Model inference strategy
+  - Default: 'cuda fp16'
+  - For larger models (e.g., 14B): Use 'cuda fp16i8' to fit within VRAM constraints
+
+*Note: Ensure your input CSV maintains the required column structure (prompt, chosen, reject) even if the reject column is empty.*
