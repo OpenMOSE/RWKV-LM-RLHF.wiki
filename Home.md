@@ -30,7 +30,7 @@ A preference optimization technique that uses odds ratios to improve model align
 #### 3. Pre-Instruct Tuning [How to Use](https://github.com/OpenMOSE/RWKV-LM-RLHF/wiki/Pre%E2%80%90Instruct-Tuning)
 Initial phase of instruction tuning that prepares the model for more specific instruction following.
 
-#### 4. Instruct Tuning
+#### 4. Instruct Tuning [How to Use](https://github.com/OpenMOSE/RWKV-LM-RLHF/wiki/Instruct-Tuning)
 Fine-tuning process that teaches the model to follow specific instructions and generate appropriate responses.
 
 #### 5. Compressed Top-k Distillation
